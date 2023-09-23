@@ -1,5 +1,5 @@
 <a href="https://github.com/davidkhachatryan123/David-Studio">
-   <img src="img/logo.png" alt="eShop logo" title="eShopOnContainers" align="right" height="60" />
+   <img src="https://github.com/davidkhachatryan123/David-Studio/blob/main/img/logo.png" alt="eShop logo" title="eShopOnContainers" align="right" height="60" />
 </a>
 
 # David Studio
