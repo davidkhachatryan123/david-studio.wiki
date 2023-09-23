@@ -2,7 +2,7 @@ This page covers the setup of your computer.
 
 > **CONTENT**
 
-- [Install Docker Desktop](https://github.com/davidkhachatryan123/David-Studio/wiki/Setup#install-docker-desktop)
+- [Install Docker Desktop](#install-docker-desktop)
 - [Configure .env file](https://github.com/davidkhachatryan123/David-Studio/wiki/Setup#configure-env-file)
   - 1. [Allow external access](https://github.com/davidkhachatryan123/David-Studio/wiki/Setup#1-allow-external-access)
   - 2. [Change MSSQL password](https://github.com/davidkhachatryan123/David-Studio/wiki/Setup#2-change-mssql-password)
