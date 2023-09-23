@@ -6,7 +6,7 @@
 
 David Studio is website of web development office.
 
-![](https://github.com/davidkhachatryan123/David-Studio/blob/main/David-Studio/img/david-studio/david-studio.png)
+![](https://github.com/davidkhachatryan123/David-Studio/blob/main/img/david-studio/david-studio.png)
 
 ## Getting Started
 
@@ -45,9 +45,9 @@ You can look at the images of website and admin panel below:
 
 | | | |
 |:-------------------------:|:-------------------------:|:-------------------------:|
-| ![](https://github.com/davidkhachatryan123/David-Studio/blob/main/David-Studio/img/david-studio/david-studio.png) | ![](https://github.com/davidkhachatryan123/David-Studio/blob/main/David-Studio/img/david-studio/about.png) | ![](https://github.com/davidkhachatryan123/David-Studio/blob/main/David-Studio/img/david-studio/top-projects.png) |
-| ![](https://github.com/davidkhachatryan123/David-Studio/blob/main/David-Studio/img/david-studio/portfolio.png) | ![](https://github.com/davidkhachatryan123/David-Studio/blob/main/David-Studio/img/david-studio/search-box.png) | ![](https://github.com/davidkhachatryan123/David-Studio/blob/main/David-Studio/img/david-studio/pricing.png) |
-| ![](https://github.com/davidkhachatryan123/David-Studio/blob/main/David-Studio/img/david-studio/circles.png) | ![](https://github.com/davidkhachatryan123/David-Studio/blob/main/David-Studio/img/david-studio/contact.png) | ![](https://github.com/davidkhachatryan123/David-Studio/blob/main/David-Studio/img/david-studio/call.png) |
+| ![](https://github.com/davidkhachatryan123/David-Studio/blob/main/img/david-studio/david-studio.png) | ![](https://github.com/davidkhachatryan123/David-Studio/blob/main/img/david-studio/about.png) | ![](https://github.com/davidkhachatryan123/David-Studio/blob/main/img/david-studio/top-projects.png) |
+| ![](https://github.com/davidkhachatryan123/David-Studio/blob/main/img/david-studio/portfolio.png) | ![](https://github.com/davidkhachatryan123/David-Studio/blob/main/img/david-studio/search-box.png) | ![](https://github.com/davidkhachatryan123/David-Studio/blob/main/img/david-studio/pricing.png) |
+| ![](https://github.com/davidkhachatryan123/David-Studio/blob/main/img/david-studio/circles.png) | ![](https://github.com/davidkhachatryan123/David-Studio/blob/main/img/david-studio/contact.png) | ![](https://github.com/davidkhachatryan123/David-Studio/blob/main/img/david-studio/call.png) |
 
 <br>
 
@@ -55,5 +55,5 @@ You can look at the images of website and admin panel below:
 
 | | | |
 |:-------------------------:|:-------------------------:|:-------------------------:|
-| ![](https://github.com/davidkhachatryan123/David-Studio/blob/main/David-Studio/img/admin-panel/projects.png) | ![](https://github.com/davidkhachatryan123/David-Studio/blob/main/David-Studio/img/admin-panel/tags.png) | ![](https://github.com/davidkhachatryan123/David-Studio/blob/main/David-Studio/img/admin-panel/top-projects.png) |
-| ![](https://github.com/davidkhachatryan123/David-Studio/blob/main/David-Studio/img/admin-panel/messages.png) | ![](https://github.com/davidkhachatryan123/David-Studio/blob/main/David-Studio/img/admin-panel/pricing.png) | ![](https://github.com/davidkhachatryan123/David-Studio/blob/main/David-Studio/img/admin-panel/users.png) |
+| ![](https://github.com/davidkhachatryan123/David-Studio/blob/main/img/admin-panel/projects.png) | ![](https://github.com/davidkhachatryan123/David-Studio/blob/main/img/admin-panel/tags.png) | ![](https://github.com/davidkhachatryan123/David-Studio/blob/main/img/admin-panel/top-projects.png) |
+| ![](https://github.com/davidkhachatryan123/David-Studio/blob/main/img/admin-panel/messages.png) | ![](https://github.com/davidkhachatryan123/David-Studio/blob/main/img/admin-panel/pricing.png) | ![](https://github.com/davidkhachatryan123/David-Studio/blob/main/img/admin-panel/users.png) |
