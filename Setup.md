@@ -29,7 +29,7 @@ You can install Docker Desktop:
 <br>
 [Docker Desktop Of Mac](https://docs.docker.com/desktop/install/mac-install/)
 
-![](https://github.com/davidkhachatryan123/David-Studio/blob/main/David-Studio/img/docker.png)
+![](https://github.com/davidkhachatryan123/David-Studio/blob/main/img/docker.png)
 
 # Configure .env file
 
@@ -116,7 +116,7 @@ docker-compose -f docker-compose.yml -f docker-compose.prod.override.yml build
 
 While building the docker images should take between 15 and 30 minutes to complete, depending on the system speed.
 
-![](https://github.com/davidkhachatryan123/David-Studio/blob/main/David-Studio/img/docker/docker-compose-build.png)
+![](https://github.com/davidkhachatryan123/David-Studio/blob/main/img/docker/docker-compose-build.png)
 
 The first time you run this command it'll take some more additional time as it needs to pull/download the dotnet/core/aspnet and SDK images, so it'll take its time.
 <br><br>
@@ -126,7 +126,7 @@ When the docker-compose build command finishes, you can check out with Docker CL
 docker images
 ```
 
-![](https://github.com/davidkhachatryan123/David-Studio/blob/main/David-Studio/img/docker/docker-images.png)
+![](https://github.com/davidkhachatryan123/David-Studio/blob/main/img/docker/docker-images.png)
 
 Those are the Docker images available in your local image repository.
 
@@ -138,7 +138,7 @@ docker-compose -f docker-compose.yml -f docker-compose.prod.override.yml up
 
 With the above single command you deploy the whole solution into your local Docker host. After a few more seconds, when all containers are deployed, you should see something like this:
 
-![](https://github.com/davidkhachatryan123/David-Studio/blob/main/David-Studio/img/docker/docker-compose-up.png)
+![](https://github.com/davidkhachatryan123/David-Studio/blob/main/img/docker/docker-compose-up.png)
 
 The next time you run "docker-compose up", the app will start much faster, because all base images will already be downloaded and ready to go.
 
@@ -158,10 +158,10 @@ docker ps
 
 Open a browser and type https://x.x.x.x/ and hit enter. You should see the SPA application like in the following screenshot:
 
-![](https://github.com/davidkhachatryan123/David-Studio/blob/main/David-Studio/img/david-studio/david-studio.png)
+![](https://github.com/davidkhachatryan123/David-Studio/blob/main/img/david-studio/david-studio.png)
 
 ## David Studio Admin Panel
 
 Open a browser and type https://x.x.x.x:4433/ and hit enter. You should see the SPA application like in the following screenshot:
 
-![](https://github.com/davidkhachatryan123/David-Studio/blob/main/David-Studio/img/david-studio/david-studio.png)
+![](https://github.com/davidkhachatryan123/David-Studio/blob/main/img/david-studio/david-studio.png)
