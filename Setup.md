@@ -29,7 +29,7 @@ You can install Docker Desktop:
 <br>
 [Docker Desktop Of Mac](https://docs.docker.com/desktop/install/mac-install/)
 
-![](https://github.com/davidkhachatryan123/David-Studio/blob/main/img/docker.png)
+![](https://github.com/davidkhachatryan123/David-Studio/blob/main/img/docker/docker.png)
 
 # Configure .env file
 
@@ -164,4 +164,4 @@ Open a browser and type https://x.x.x.x/ and hit enter. You should see the SPA a
 
 Open a browser and type https://x.x.x.x:4433/ and hit enter. You should see the SPA application like in the following screenshot:
 
-![](https://github.com/davidkhachatryan123/David-Studio/blob/main/img/david-studio/david-studio.png)
+![](https://github.com/davidkhachatryan123/David-Studio/blob/main/img/admin-panel/projects.png)
